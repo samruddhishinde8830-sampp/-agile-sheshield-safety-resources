@@ -13,3 +13,6 @@ SheShield is a women’s safety platform that provides emergency helpline number
 ##Branching strategy
 -main stable code
 -feature branches:registraction feature
+-full name
+-email
+-password
