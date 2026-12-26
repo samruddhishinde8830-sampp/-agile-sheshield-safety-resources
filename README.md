@@ -1,1 +1,12 @@
-# -agile-sheshield-safety-resources
+# -agile-sheshield-safety-resources 
+## project discription
+SheShield is a women’s safety platform that provides emergency helpline numbers, safety tips, legal support, nearby police stations, and self-defense resources to empower women and help them stay safe and confident.
+## Team member
+-samruddhi shinde
+-renuka kolekar
+-aditi kichame
+-shravani khule
+## Tools used
+-github
+-agile board
+-markdown
