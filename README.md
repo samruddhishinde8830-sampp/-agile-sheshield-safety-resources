@@ -12,7 +12,7 @@ SheShield is a women’s safety platform that provides emergency helpline number
 -markdown
 ## Branching strategy
 -main stable code
--feature branches:registraction feature
+-feature branches:registration feature
 -full name
 -email
 -password
